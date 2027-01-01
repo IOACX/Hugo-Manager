@@ -1,0 +1,108 @@
+:root {
+  color-scheme: light;
+
+  /* Kanso（简素）Zinc 灰阶表面体系 */
+  --ui-background: #fafafa;
+  --ui-surface: #ffffff;
+  --ui-surface-subtle: #f4f4f5;
+
+  /* 文字层级 */
+  --ui-text: #18181b;
+  --ui-text-muted: #52525b;
+  --ui-text-disabled: #a1a1aa;
+
+  /* 边界：装饰与控件分层 */
+  --ui-border: #e4e4e7;
+  --ui-border-control: #71717a;
+
+  /* Indigo 强调体系 */
+  --ui-accent: #4f46e5;
+  --ui-accent-text: #4338ca;
+  --ui-accent-soft: #eef2ff;
+  --ui-accent-border: #c7d2fe;
+  --ui-focus-ring: #4f46e5;
+  --ui-link: #4338ca;
+
+  /* 主要操作（Kanso Invert 按钮） */
+  --ui-action-bg: #18181b;
+  --ui-action-text: #ffffff;
+
+  /* 互动状态层 */
+  --ui-state-hover: rgb(24 24 27 / 5%);
+  --ui-state-active: rgb(24 24 27 / 10%);
+
+  /* 语义状态（Emerald / Amber / Rose） */
+  --ui-success: #047857;
+  --ui-success-soft: #ecfdf5;
+  --ui-success-solid: #047857;
+  --ui-on-success-solid: #ffffff;
+  --ui-warning: #92400e;
+  --ui-warning-soft: #fef3c7;
+  --ui-warning-solid: #92400e;
+  --ui-on-warning-solid: #ffffff;
+  --ui-error: #b91c1c;
+  --ui-error-soft: #fef2f2;
+  --ui-error-solid: #b91c1c;
+  --ui-on-error-solid: #ffffff;
+
+  /* 层级与阴影 */
+  --ui-overlay: rgb(9 9 11 / 48%);
+  --ui-shadow-overlay: 0 12px 32px rgb(9 9 11 / 12%);
+  --ui-shadow-soft: 0 1px 3px rgb(9 9 11 / 5%), 0 1px 2px rgb(9 9 11 / 4%);
+
+  /* Kanso 温润有机圆角规范 */
+  --ui-radius-card: 16px;
+  --ui-radius-control: 10px;
+  --ui-radius-pill: 9999px;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Kanso（简素）Zinc-950 暗黑基底 */
+  --ui-background: #09090b;
+  --ui-surface: #18181b;
+  --ui-surface-subtle: #27272a;
+
+  --ui-text: #f4f4f5;
+  --ui-text-muted: #a1a1aa;
+  --ui-text-disabled: #71717a;
+
+  --ui-border: #27272a;
+  --ui-border-control: #85858f;
+
+  --ui-accent: #818cf8;
+  --ui-accent-text: #a5b4fc;
+  --ui-accent-soft: #1e1b4b;
+  --ui-accent-border: #3730a3;
+  --ui-focus-ring: #818cf8;
+  --ui-link: #a5b4fc;
+
+  --ui-action-bg: #f4f4f5;
+  --ui-action-text: #18181b;
+
+  --ui-state-hover: rgb(244 244 245 / 7%);
+  --ui-state-active: rgb(244 244 245 / 13%);
+
+  --ui-success: #34d399;
+  --ui-success-soft: #064e3b;
+  --ui-success-solid: #34d399;
+  --ui-on-success-solid: #09090b;
+  --ui-warning: #fbbf24;
+  --ui-warning-soft: #451a03;
+  --ui-warning-solid: #fbbf24;
+  --ui-on-warning-solid: #09090b;
+  --ui-error: #f87171;
+  --ui-error-soft: #450a0a;
+  --ui-error-solid: #f87171;
+  --ui-on-error-solid: #09090b;
+
+  --ui-overlay: rgb(0 0 0 / 62%);
+  --ui-shadow-overlay: 0 0 0 1px var(--ui-border);
+  --ui-shadow-soft: 0 1px 2px rgb(0 0 0 / 28%);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ui-focus-ring);
+  outline-offset: 2px;
+}
